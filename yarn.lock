@@ -92,10 +92,10 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@colordx/core@^7.3.0":
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/@colordx/core/-/core-7.3.0.tgz#84eaf97d4e764254e5085e7af7583eb2dd216d0c"
-  integrity sha512-LVzTTPhX7wpy7TkGjouA9zbbCBIw92RGm7ZQqSKFE0oYE3sMx2FGXz90eVpgw7k/+wrrY+qJ86nHXifZWMS5jA==
+"@colordx/core@^7.5.0":
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/@colordx/core/-/core-7.5.0.tgz#d51446a5dc41d8d81d487dc9f168ffed8a37931c"
+  integrity sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g==
 
 "@csstools/css-calc@^3.4.3":
   version "3.4.3"
@@ -121,6 +121,11 @@
   version "4.0.2"
   resolved "https://registry.yarnpkg.com/@csstools/css-tokenizer/-/css-tokenizer-4.0.2.tgz#7c11bbc7e2912a7def676d72ba6e00895aadc0d5"
   integrity sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==
+
+"@csstools/css-tokenizer@^4.0.3":
+  version "4.0.3"
+  resolved "https://registry.yarnpkg.com/@csstools/css-tokenizer/-/css-tokenizer-4.0.3.tgz#eeab5057075343851c12b5181bd6efb463b0dd11"
+  integrity sha512-gdkFe/Z4KU1q8Y5S3GYScXGcOnO56dgWwIs5+97Ij1VIKISItOIUlCXUq4VLbdnRclF+SSQ49sLsn3KeV111AA==
 
 "@csstools/media-query-list-parser@^5.0.2":
   version "5.0.2"
@@ -1251,6 +1256,11 @@ caniuse-lite@^1.0.0, caniuse-lite@^1.0.30001760, caniuse-lite@^1.0.30001826:
   resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001826.tgz#6c2cc43e4858e54d6f7200fa87b4de93cb39aa77"
   integrity sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==
 
+caniuse-lite@^1.0.30001829:
+  version "1.0.30001830"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001830.tgz#292c5c39cc0e1a58331612390b71814a2a1c8a45"
+  integrity sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==
+
 caseless@~0.12.0:
   version "0.12.0"
   resolved "https://registry.yarnpkg.com/caseless/-/caseless-0.12.0.tgz#1b681c21ff84033c826543090689420d187151dc"
@@ -1663,16 +1673,16 @@ cssnano-utils@^9.0.0:
   dependencies:
     "@csstools/css-tokenizer" "^4.0.2"
 
-cssnano@9.9.0:
-  version "9.9.0"
-  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-9.9.0.tgz#0142bb21b35a797256c79e63c14a74211bdcd314"
-  integrity sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==
+cssnano@10.0.1:
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-10.0.1.tgz#07767bbabb349a30b7a31424652af1133e136e0e"
+  integrity sha512-DQme3LsWE8PlaM4pyNY4XeCtRTLBSm1I82ovKUPcZHtsnHYbgxvxgGm187J+tyTj7j0zoWCOKClvJR/ugMu2MQ==
   dependencies:
-    "@colordx/core" "^7.3.0"
-    "@csstools/css-tokenizer" "^4.0.2"
-    browserslist "^4.29.3"
-    caniuse-api "^4.0.0"
-    postcss-calc "^11.2.2"
+    "@colordx/core" "^7.5.0"
+    "@csstools/css-tokenizer" "^4.0.3"
+    browserslist "^4.29.6"
+    caniuse-lite "^1.0.30001829"
+    postcss-calc "^11.3.0"
 
 csso@^5.0.5:
   version "5.0.5"
@@ -4559,7 +4569,7 @@ postcss-browser-comments@^6.0.1:
   resolved "https://registry.yarnpkg.com/postcss-browser-comments/-/postcss-browser-comments-6.0.2.tgz#6fb4f12d4aba7037282c91fce4bd026959cabb8e"
   integrity sha512-bZFLM8UZupVsuZDR4zFbzrPtKN6Xqpgj+C+vaxlL8r5E0cyhSO4OD3z+MjKstoQsIaKiQS+/Xci5jBUGyo9HlA==
 
-postcss-calc@^11.2.2:
+postcss-calc@^11.3.0:
   version "11.3.0"
   resolved "https://registry.yarnpkg.com/postcss-calc/-/postcss-calc-11.3.0.tgz#b0d961d7aeaf662c024d463b9dffb48c227a4277"
   integrity sha512-DjOpy9au57PK8MXPrjDbGIVjO6VN4CGy4ADzPGi1vEJ0XOpJ/MxoCB5FRgQ3Hnv58oobpBZtERS/qwQVT3WPWQ==
