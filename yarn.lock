@@ -533,6 +533,38 @@
     "@typescript-eslint/types" "8.76.0"
     eslint-visitor-keys "^5.0.0"
 
+"@typescript/native@npm:typescript@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-7.1.2.tgz#b78526b9895c0c21b4853a4c2ac5330f970b5867"
+  integrity sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==
+  optionalDependencies:
+    "@typescript/typescript-aix-ppc64" "7.1.2"
+    "@typescript/typescript-android-arm64" "7.1.2"
+    "@typescript/typescript-darwin-arm64" "7.1.2"
+    "@typescript/typescript-darwin-x64" "7.1.2"
+    "@typescript/typescript-freebsd-arm64" "7.1.2"
+    "@typescript/typescript-freebsd-x64" "7.1.2"
+    "@typescript/typescript-linux-arm" "7.1.2"
+    "@typescript/typescript-linux-arm64" "7.1.2"
+    "@typescript/typescript-linux-loong64" "7.1.2"
+    "@typescript/typescript-linux-mips64el" "7.1.2"
+    "@typescript/typescript-linux-ppc64" "7.1.2"
+    "@typescript/typescript-linux-riscv64" "7.1.2"
+    "@typescript/typescript-linux-s390x" "7.1.2"
+    "@typescript/typescript-linux-x64" "7.1.2"
+    "@typescript/typescript-netbsd-arm64" "7.1.2"
+    "@typescript/typescript-netbsd-x64" "7.1.2"
+    "@typescript/typescript-openbsd-arm64" "7.1.2"
+    "@typescript/typescript-openbsd-x64" "7.1.2"
+    "@typescript/typescript-sunos-x64" "7.1.2"
+    "@typescript/typescript-win32-arm64" "7.1.2"
+    "@typescript/typescript-win32-x64" "7.1.2"
+
+"@typescript/old@npm:typescript@^6":
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-6.0.3.tgz#90251dc007916e972786cb94d74d15b185577d21"
+  integrity sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==
+
 "@typescript/typescript-aix-ppc64@7.1.2":
   version "7.1.2"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-aix-ppc64/-/typescript-aix-ppc64-7.1.2.tgz#27a5144eef48a58497c3e04aee84222449a18271"
@@ -6210,32 +6242,12 @@ typedarray@~0.0.5:
   resolved "https://registry.yarnpkg.com/typedarray/-/typedarray-0.0.7.tgz#799207136a37f3b3efb8c66c40010d032714dc73"
   integrity sha512-ueeb9YybpjhivjbHP2LdFDAjbS948fGEPj+ACAMs4xCMmh72OCOMQWBQKlaN4ZNQ04yfLSDLSx1tGRIoWimObQ==
 
-typescript@7.1.2:
-  version "7.1.2"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-7.1.2.tgz#b78526b9895c0c21b4853a4c2ac5330f970b5867"
-  integrity sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==
-  optionalDependencies:
-    "@typescript/typescript-aix-ppc64" "7.1.2"
-    "@typescript/typescript-android-arm64" "7.1.2"
-    "@typescript/typescript-darwin-arm64" "7.1.2"
-    "@typescript/typescript-darwin-x64" "7.1.2"
-    "@typescript/typescript-freebsd-arm64" "7.1.2"
-    "@typescript/typescript-freebsd-x64" "7.1.2"
-    "@typescript/typescript-linux-arm" "7.1.2"
-    "@typescript/typescript-linux-arm64" "7.1.2"
-    "@typescript/typescript-linux-loong64" "7.1.2"
-    "@typescript/typescript-linux-mips64el" "7.1.2"
-    "@typescript/typescript-linux-ppc64" "7.1.2"
-    "@typescript/typescript-linux-riscv64" "7.1.2"
-    "@typescript/typescript-linux-s390x" "7.1.2"
-    "@typescript/typescript-linux-x64" "7.1.2"
-    "@typescript/typescript-netbsd-arm64" "7.1.2"
-    "@typescript/typescript-netbsd-x64" "7.1.2"
-    "@typescript/typescript-openbsd-arm64" "7.1.2"
-    "@typescript/typescript-openbsd-x64" "7.1.2"
-    "@typescript/typescript-sunos-x64" "7.1.2"
-    "@typescript/typescript-win32-arm64" "7.1.2"
-    "@typescript/typescript-win32-x64" "7.1.2"
+"typescript@npm:@typescript/typescript6@6.0.2":
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript6/-/typescript6-6.0.2.tgz#79e0e47492564c83f8602013d7dd10d5ebc51a8c"
+  integrity sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==
+  dependencies:
+    "@typescript/old" "npm:typescript@^6"
 
 ua-parser-js@^1.0.33:
   version "1.0.42"

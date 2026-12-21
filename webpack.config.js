@@ -156,7 +156,10 @@ module.exports = (env, argv) => {
 				},
 				{
 					test: /\.ts$/,
-					loader: 'ts-loader'
+					loader: 'ts-loader',
+					options: {
+						compiler: '@typescript/native'
+					}
 				},
 				{
 					test: /\.js/,
