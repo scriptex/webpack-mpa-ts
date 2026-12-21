@@ -1,7 +1,5 @@
 {
 	"compilerOptions": {
-		"alwaysStrict": true,
-		"allowSyntheticDefaultImports": true,
 		"allowJs": false,
 		"checkJs": false,
 		"declaration": false,
@@ -16,7 +14,6 @@
 		"noImplicitAny": false,
 		"noImplicitReturns": true,
 		"noImplicitThis": true,
-		"noStrictGenericChecks": false,
 		"rootDir": ".",
 		"outDir": "./assets/dist/",
 		"pretty": true,
